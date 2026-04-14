@@ -1,0 +1,36 @@
+# PlanWatch dependencies
+
+# HTTP client (async)
+httpx==0.27.0
+
+# HTML parsing
+beautifulsoup4==4.12.3
+lxml==5.2.1
+
+# Database
+sqlalchemy==2.0.30
+asyncpg==0.29.0           # PostgreSQL async driver
+alembic==1.13.1           # DB migrations
+
+# API
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+
+# Scheduling
+apscheduler==3.10.4
+
+# Notifications
+httpx>=0.27.0             # already listed above (Slack webhooks)
+
+# Data / utilities
+python-dateutil==2.9.0
+python-dotenv==1.0.1
+
+# Optional: PDF parsing for decision notices
+pypdf==4.2.0
+
+# Development
+pytest==8.2.0
+pytest-asyncio==0.23.6
+httpx[test]>=0.27.0
